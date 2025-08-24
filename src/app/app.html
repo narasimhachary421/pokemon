@@ -1,0 +1,7 @@
+<div>
+    <input type="text" [(ngModel)]="choose" placeholder="Please Enter city Name">
+    <button (click)="getcharacter()">Get weather</button>
+</div>
+<p><strong>Height:</strong> {{ details.height }}</p>
+    <p><strong>Weight:</strong> {{ details.weight }}</p>
+    <p><strong>Type:</strong> {{ details.types[0].type.name }}</p>
